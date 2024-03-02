@@ -1,4 +1,4 @@
-**Introduction**
+**Introduction:**
 
 The project aims to develop flippers for a pinball machine using Arduino Uno microcontroller board. These flippers, essential for gameplay control, will serve as a pivotal component within the broader context of a pinball machine. The objective extends beyond the construction of flippers; they will be seamlessly integrated into a fully operational pinball machine, serving as a component of the final group project. By implementing these flippers alongside other pinball elements, such as bumpers, targets, and scoring mechanisms, the project will culminate in the creation of an engaging and interactive pinball experience, showcasing the collaborative efforts of the team.
 

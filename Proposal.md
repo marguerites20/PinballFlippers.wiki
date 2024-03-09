@@ -14,6 +14,9 @@ The system will be designed and built according to the diagram below, comprising
 
 <img width="458" alt="Screenshot 2024-03-02 at 4 42 37 PM" src="https://github.com/marguerites20/PinballFlippers/assets/93600413/b278380b-e219-4968-8872-8f9a56d6b1b1">
 
+
+**Setup:**
+
 The diagram below shows the wiring for the solenoid and pushbutton, and all additional components needed for each flipper. For each flipper, the components that will be used are:
 
 - 5V solenoid

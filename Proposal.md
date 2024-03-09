@@ -12,6 +12,18 @@ The project aims to develop flippers for a pinball machine using Arduino Uno mic
 
 The system will be designed and built according to the diagram below, comprising four key components: the flipper, a fixed rotation joint, a solenoid, and a mechanism to attach the solenoid to the flipper using a nut and bolt. The electrical setup involves the Arduino Uno, which will control the solenoid's activation via pushbuttons. Software implementation will be done in C code on the Arduino Uno, enabling precise control of the flipper mechanism.
 
-
-
 <img width="458" alt="Screenshot 2024-03-02 at 4 42 37 PM" src="https://github.com/marguerites20/PinballFlippers/assets/93600413/b278380b-e219-4968-8872-8f9a56d6b1b1">
+
+The diagram below shows the wiring for the solenoid and pushbutton, and all additional components needed for each flipper. For each flipper, the components that will be used are:
+
+- 5V solenoid
+- Arduino Uno R3
+- USB cable
+- 1 kOhm resistor
+- 10 kOhm resistor
+- 1 pushbutton
+- 11 wires
+- IN4001 diode
+- TIP102 transistor (NPN)
+
+<img width="606" alt="Screenshot 2024-03-09 at 2 12 08 PM" src="https://github.com/marguerites20/PinballFlippers/assets/93600413/08023872-643b-4308-9d3f-83c3a1ba0523">

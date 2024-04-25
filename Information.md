@@ -1,4 +1,4 @@
-```markdown
+
 ## Flipper Information
 
 The pinball flipper design and execution involve a meticulously crafted mechanism that integrates both hardware and software components to achieve precise control and responsiveness. Below is a technical overview of the flipper design and its execution:
@@ -31,6 +31,5 @@ The pinball flipper design and execution involve a meticulously crafted mechanis
 
 <!-- Placeholder for flipper demo -->
 
-```
 
 

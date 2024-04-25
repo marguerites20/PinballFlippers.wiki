@@ -1,4 +1,3 @@
-```markdown
 ## Flipper Information
 
 ### Design Components:
@@ -44,4 +43,3 @@
 ### Flipper Demo
 
 Watch the solenoid in action [here](https://youtube.com/shorts/xeH0o7qEMbc?feature=share).
-```

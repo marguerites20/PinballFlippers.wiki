@@ -4,7 +4,8 @@
 
 - **Arduino Uno R3 Microcontroller:** Controls solenoid activation.
 
-![Arduino Uno R3]((https://github.com/marguerites20/PinballFlippers/assets/93600413/7d20c33a-c11c-4da6-9b21-26e6aeed1d5c))
+![image](https://github.com/marguerites20/PinballFlippers/assets/93600413/1215d82b-bd52-40de-bd79-804f74fced10)
+
 - **Solenoid:** Propels the flipper to hit the pinball.
 
 ![Solenoid](https://github.com/marguerites20/PinballFlippers/assets/93600413/019d67f1-9092-4eba-95e9-ec704205ad3c)

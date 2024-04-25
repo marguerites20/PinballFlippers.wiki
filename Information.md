@@ -23,13 +23,12 @@ The pinball flipper design and execution involve a meticulously crafted mechanis
 
 4. **Testing and Calibration:** Once assembled and programmed, the flipper mechanism undergoes rigorous testing to validate its functionality and performance. This includes testing for smooth movement, proper solenoid activation, and responsiveness to user input. Any necessary adjustments or calibrations are made to optimize performance and ensure consistent gameplay experience.
 
-### Flipper Images
-
 <!-- Placeholder for flipper images -->
+![Flipper Setup](https://github.com/marguerites20/PinballFlippers/assets/93600413/7532541b-634c-48eb-9fb6-0b6fb0192745)
 
 ### Flipper Demo
 
-<!-- Placeholder for flipper demo -->
+A demonstration showcasing the solenoid in action can be viewed [here](https://youtube.com/shorts/xeH0o7qEMbc?feature=share). This demo provides a visual representation of the solenoid's operation and its role in the overall flipper mechanism.
 
 
 

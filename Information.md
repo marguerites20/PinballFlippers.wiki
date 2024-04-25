@@ -41,6 +41,6 @@
 - **Flipper Setup:**
   ![Flipper Setup](https://github.com/marguerites20/PinballFlippers/assets/93600413/7532541b-634c-48eb-9fb6-0b6fb0192745)
 
-### Flipper Demo
+### Flipper Demos
 
 Watch the solenoid in action [here](https://youtube.com/shorts/xeH0o7qEMbc?feature=share).

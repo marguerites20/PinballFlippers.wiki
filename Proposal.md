@@ -21,13 +21,19 @@ The system will be designed and built according to the diagram below, comprising
 The diagram below shows the wiring for the solenoid and pushbutton, and all additional components needed for each flipper. For each flipper, the components that will be used are:
 
 - 5V solenoid
+- 12V 2A power supply AC adapter 
 - Arduino Uno R3
 - USB cable
 - 1 kOhm resistor
 - 10 kOhm resistor
 - 1 pushbutton
-- 11 wires
+- 12 wires
 - IN4001 diode
 - TIP102 transistor (NPN)
 
-<img width="606" alt="Screenshot 2024-03-09 at 2 12 08 PM" src="https://github.com/marguerites20/PinballFlippers/assets/93600413/08023872-643b-4308-9d3f-83c3a1ba0523">
+<img width="882" alt="Screenshot 2024-04-25 at 10 35 43 AM" src="https://github.com/marguerites20/PinballFlippers/assets/93600413/7532541b-634c-48eb-9fb6-0b6fb0192745">
+
+
+
+
+

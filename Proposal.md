@@ -36,4 +36,3 @@ The wiring diagram below illustrates the connections for the solenoid and pushbu
 
 
 
-

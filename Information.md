@@ -6,6 +6,7 @@
   ![Arduino Uno R3](https://github.com/marguerites20/PinballFlippers/assets/93600413/1215d82b-bd52-40de-bd79-804f74fced10)
 
 - **Solenoid:** Propels the flipper to hit the pinball.
+
   ![Solenoid](https://github.com/marguerites20/PinballFlippers/assets/93600413/019d67f1-9092-4eba-95e9-ec704205ad3c)
 
 - **Flipper Mechanism:** Includes flipper arm and attachment for solenoid.

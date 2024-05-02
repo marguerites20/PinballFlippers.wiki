@@ -69,15 +69,19 @@ Once the 3D model was finalized, it was exported in a suitable file format for f
 ### Flipper Images
 
 - **Cardboard Flippers**
+
   ![Cardboard Flippers](https://github.com/marguerites20/PinballFlippers/assets/93600413/b40f934e-f3a4-49ce-b355-7b885a23351c)
 
 - **Flipper Setup**
+
   ![Flipper Setup](https://github.com/marguerites20/PinballFlippers/assets/93600413/7532541b-634c-48eb-9fb6-0b6fb0192745)
 
 - **Solenoid Casing**
+
   ![Solenoid Casing](https://github.com/marguerites20/PinballFlippers/assets/93600413/c8c1e1c3-a089-4e7c-81a5-6e2ab9d73efa)
 
 - **3D Model**
+
   ![3D Model](https://github.com/marguerites20/PinballFlippers/assets/93600413/7251a1c3-7096-49f0-a66a-d31fbfc8e785)
 
 ### Flipper Demos

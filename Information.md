@@ -56,6 +56,12 @@ In summary, flippers are essential components of pinball machines that enable pl
 - **Flipper Setup:**
   ![Flipper Setup](https://github.com/marguerites20/PinballFlippers/assets/93600413/7532541b-634c-48eb-9fb6-0b6fb0192745)
 
+- **Solenoid Casing:**
+<img width="717" alt="Screenshot 2024-05-01 at 11 22 04 PM" src="https://github.com/marguerites20/PinballFlippers/assets/93600413/c8c1e1c3-a089-4e7c-81a5-6e2ab9d73efa">
+
+- **3D Model:**
+<img width="246" alt="Screenshot 2024-05-02 at 10 21 32 AM" src="https://github.com/marguerites20/PinballFlippers/assets/93600413/7251a1c3-7096-49f0-a66a-d31fbfc8e785">
+
 ### Flipper Demos
 
 Watch the solenoid in action [here](https://youtube.com/shorts/xeH0o7qEMbc?feature=share).

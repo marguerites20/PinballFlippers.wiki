@@ -75,7 +75,7 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/b40f934e-f3a4-49ce-b355-7b885a23351c" alt="Cardboard Flippers" width="400">
   </p>
 
-- **Flipper Setup**
+- **Flipper Schematic**
 
   <p align="center">
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/7532541b-634c-48eb-9fb6-0b6fb0192745" alt="Flipper Setup" width="400">

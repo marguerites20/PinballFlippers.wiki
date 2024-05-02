@@ -95,8 +95,6 @@ Once the 3D model was finalized, it was exported in a suitable file format for f
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/c8c1e1c3-a089-4e7c-81a5-6e2ab9d73efa" alt="Solenoid Casing" width="400">
   </p>
 
-- **3D Printing Process**
-
 ### 3D Printing with Original Prusa Mini
 
 The physical prototypes of the flipper assembly were created using the Original Prusa Mini 3D printer. The Prusa Mini is a compact and reliable 3D printer known for its ease of use and high-quality prints. Its open-source design and robust community support make it a popular choice among hobbyists and professionals alike.

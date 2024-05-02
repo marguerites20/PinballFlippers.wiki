@@ -83,11 +83,13 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
 
 ### 3D Modeling with Autodesk Fusion 360
 
-The 3D model of the flipper assembly was created using Autodesk Fusion 360, a powerful computer-aided design (CAD) software. Fusion 360 offers a comprehensive set of tools for modeling, simulation, and rendering, making it ideal for designing complex mechanical parts.
+3D modeling was done to make a casing for the solenoid, meant to act as a way to fix the solenoid in place while it activates and pulls the flipper mechanism. Keeping the solenoid stationary was an important part of the design. 
 
-In the design process, various features such as dimensions, shapes, and assembly constraints were meticulously defined using Fusion 360's intuitive interface. The software's parametric modeling capabilities allowed for easy iteration and adjustment of the design to ensure compatibility with the flipper mechanism and other components.
+The 3D model of the solenoid casing was created using Autodesk Fusion 360, a powerful computer-aided design (CAD) software. Fusion 360 offers a comprehensive set of tools for modeling, simulation, and rendering, making it ideal for designing complex mechanical parts.
 
-Once the 3D model was finalized, it was exported in a suitable file format for fabrication, enabling the creation of physical prototypes using additive manufacturing techniques such as 3D printing. This digital-to-physical workflow facilitated the rapid prototyping and refinement of the flipper assembly, ultimately contributing to the successful execution of the project.
+In the design process, various features such as dimensions, shapes, and assembly constraints were defined using Fusion 360's intuitive interface. The software's parametric modeling capabilities allowed for easy iteration and adjustment of the design to ensure compatibility with the flipper mechanism and other components.
+
+Once the 3D model was finalized, it was exported in a .stl file format for fabrication, enabling the creation of physical prototypes using 3D printing. 
 
 - **Solenoid Casing - CAD**
 
@@ -101,17 +103,11 @@ The physical prototypes of the flipper assembly were created using the Original 
 
 With its intuitive interface and automatic calibration features, the Prusa Mini ensured consistent and precise printing of the flipper components. Its heated print bed and filament sensor further enhanced the printing process, resulting in durable and accurate prototypes ready for testing and integration into the pinball machine.
 
-  <p align="center">
-    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/7251a1c3-7096-49f0-a66a-d31fbfc8e785" alt="3D Model" width="400">
-  </p>
-
-  <p align="center">
-    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/9b1d999d-6ed4-42cd-a32c-e08dd151ded2" alt="Screenshot 2024-05-02 at 10 48 32 AM" width="400">
-  </p>
-
-  <p align="center">
-    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/1392c8e8-9065-4a9a-886f-e1177ed7cb4d" alt="Screenshot 2024-05-02 at 10 48 44 AM" width="400">
-  </p>
+<p align="center">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/7251a1c3-7096-49f0-a66a-d31fbfc8e785" alt="3D Model" width="400">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/9b1d999d-6ed4-42cd-a32c-e08dd151ded2" alt="Screenshot 2024-05-02 at 10 48 32 AM" width="400">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/1392c8e8-9065-4a9a-886f-e1177ed7cb4d" alt="Screenshot 2024-05-02 at 10 48 44 AM" width="400">
+</p>
 
 ### Flipper Demos
 

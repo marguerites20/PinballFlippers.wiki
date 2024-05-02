@@ -97,6 +97,12 @@ Once the 3D model was finalized, it was exported in a suitable file format for f
 
 - **3D Printing Process**
 
+### 3D Printing with Original Prusa Mini
+
+The physical prototypes of the flipper assembly were created using the Original Prusa Mini 3D printer. The Prusa Mini is a compact and reliable 3D printer known for its ease of use and high-quality prints. Its open-source design and robust community support make it a popular choice among hobbyists and professionals alike.
+
+With its intuitive interface and automatic calibration features, the Prusa Mini ensured consistent and precise printing of the flipper components. Its heated print bed and filament sensor further enhanced the printing process, resulting in durable and accurate prototypes ready for testing and integration into the pinball machine.
+
   <p align="center">
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/7251a1c3-7096-49f0-a66a-d31fbfc8e785" alt="3D Model" width="400">
   </p>
@@ -113,9 +119,4 @@ Once the 3D model was finalized, it was exported in a suitable file format for f
 
 Watch the solenoid in action [here](https://youtube.com/shorts/xeH0o7qEMbc?feature=share).
 
-### 3D Printing with Original Prusa Mini
-
-The physical prototypes of the flipper assembly were created using the Original Prusa Mini 3D printer. The Prusa Mini is a compact and reliable 3D printer known for its ease of use and high-quality prints. Its open-source design and robust community support make it a popular choice among hobbyists and professionals alike.
-
-With its intuitive interface and automatic calibration features, the Prusa Mini ensured consistent and precise printing of the flipper components. Its heated print bed and filament sensor further enhanced the printing process, resulting in durable and accurate prototypes ready for testing and integration into the pinball machine.
 

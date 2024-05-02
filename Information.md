@@ -78,13 +78,18 @@ In the design process, various features such as dimensions, shapes, and assembly
 
 Once the 3D model was finalized, it was exported in a suitable file format for fabrication, enabling the creation of physical prototypes using additive manufacturing techniques such as 3D printing. This digital-to-physical workflow facilitated the rapid prototyping and refinement of the flipper assembly, ultimately contributing to the successful execution of the project.
 
-- **Solenoid Casing**
+- **Solenoid Casing - CAD**
 
   ![Solenoid Casing](https://github.com/marguerites20/PinballFlippers/assets/93600413/c8c1e1c3-a089-4e7c-81a5-6e2ab9d73efa)
 
-- **3D Model**
+- **3D Printing Process**
 
   ![3D Model](https://github.com/marguerites20/PinballFlippers/assets/93600413/7251a1c3-7096-49f0-a66a-d31fbfc8e785)
+
+<img width="527" alt="Screenshot 2024-05-02 at 10 48 32 AM" src="https://github.com/marguerites20/PinballFlippers/assets/93600413/9b1d999d-6ed4-42cd-a32c-e08dd151ded2">
+
+<img width="519" alt="Screenshot 2024-05-02 at 10 48 44 AM" src="https://github.com/marguerites20/PinballFlippers/assets/93600413/1392c8e8-9065-4a9a-886f-e1177ed7cb4d">
+
 
 ### Flipper Demos
 

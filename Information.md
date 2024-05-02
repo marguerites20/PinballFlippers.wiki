@@ -58,14 +58,6 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
    - Comprehensive testing for functionality and reliability.
    - **Success and Satisfaction:** 12V power supply enhanced performance, resolving initial limitations.
 
-### 3D Modeling with Autodesk Fusion 360
-
-The 3D model of the flipper assembly was created using Autodesk Fusion 360, a powerful computer-aided design (CAD) software. Fusion 360 offers a comprehensive set of tools for modeling, simulation, and rendering, making it ideal for designing complex mechanical parts.
-
-In the design process, various features such as dimensions, shapes, and assembly constraints were meticulously defined using Fusion 360's intuitive interface. The software's parametric modeling capabilities allowed for easy iteration and adjustment of the design to ensure compatibility with the flipper mechanism and other components.
-
-Once the 3D model was finalized, it was exported in a suitable file format for fabrication, enabling the creation of physical prototypes using additive manufacturing techniques such as 3D printing. This digital-to-physical workflow facilitated the rapid prototyping and refinement of the flipper assembly, ultimately contributing to the successful execution of the project.
-
 ### Flipper Images
 
 - **Cardboard Flippers**
@@ -75,6 +67,14 @@ Once the 3D model was finalized, it was exported in a suitable file format for f
 - **Flipper Setup**
 
   ![Flipper Setup](https://github.com/marguerites20/PinballFlippers/assets/93600413/7532541b-634c-48eb-9fb6-0b6fb0192745)
+
+### 3D Modeling with Autodesk Fusion 360
+
+The 3D model of the flipper assembly was created using Autodesk Fusion 360, a powerful computer-aided design (CAD) software. Fusion 360 offers a comprehensive set of tools for modeling, simulation, and rendering, making it ideal for designing complex mechanical parts.
+
+In the design process, various features such as dimensions, shapes, and assembly constraints were meticulously defined using Fusion 360's intuitive interface. The software's parametric modeling capabilities allowed for easy iteration and adjustment of the design to ensure compatibility with the flipper mechanism and other components.
+
+Once the 3D model was finalized, it was exported in a suitable file format for fabrication, enabling the creation of physical prototypes using additive manufacturing techniques such as 3D printing. This digital-to-physical workflow facilitated the rapid prototyping and refinement of the flipper assembly, ultimately contributing to the successful execution of the project.
 
 - **Solenoid Casing**
 

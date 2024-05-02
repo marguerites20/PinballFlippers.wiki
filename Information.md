@@ -104,9 +104,9 @@ The physical prototypes of the flipper assembly were created using the Original 
 With its intuitive interface and automatic calibration features, the Prusa Mini ensured consistent and precise printing of the flipper components. Its heated print bed and filament sensor further enhanced the printing process, resulting in durable and accurate prototypes ready for testing and integration into the pinball machine.
 
 <p align="center">
-  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/7251a1c3-7096-49f0-a66a-d31fbfc8e785" alt="3D Model" width="400">
   <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/9b1d999d-6ed4-42cd-a32c-e08dd151ded2" alt="Screenshot 2024-05-02 at 10 48 32 AM" width="400">
   <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/1392c8e8-9065-4a9a-886f-e1177ed7cb4d" alt="Screenshot 2024-05-02 at 10 48 44 AM" width="400">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/7251a1c3-7096-49f0-a66a-d31fbfc8e785" alt="3D Model" width="400">
 </p>
 
 ### Flipper Demos

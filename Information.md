@@ -83,7 +83,7 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
 
 ### 3D Modeling with Autodesk Fusion 360
 
-3D modeling was done to make a casing for the solenoid, meant to act as a way to fix the solenoid in place while it activates and pulls the flipper mechanism. Keeping the solenoid stationary was an important part of the design. 
+3D modeling was done to make a casing for the solenoid, meant to act as a way to fix the solenoid in place while it activates and pulls the flipper mechanism. Keeping the solenoid stationary was an important part of the design. It also hides the solenoid from the player and adds to the aesthetic appearance of the Barbie-themed machine. 
 
 The 3D model of the solenoid casing was created using Autodesk Fusion 360, a powerful computer-aided design (CAD) software. Fusion 360 offers a comprehensive set of tools for modeling, simulation, and rendering, making it ideal for designing complex mechanical parts.
 

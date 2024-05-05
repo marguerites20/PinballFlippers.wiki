@@ -1,4 +1,4 @@
-## Flipper Information
+## Flipper Report
 
 ### How Flippers Work
 

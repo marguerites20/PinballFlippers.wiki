@@ -67,9 +67,9 @@ In summary, flippers are essential components of pinball machines that enable pl
   <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/078a7d80-72ce-435c-b55d-ebada2a67ad1" alt="Pushbutton" width="300">
   <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/307fced0-d55b-411d-bcd4-494adc5ffb1d" alt="Diode" width="300">
   <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/307e8d8c-6aa0-4e2a-99d1-480dd30d0621" alt="Transistor" width="300">
-  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/d7149e7e-2d23-4650-ac42-9e366b81264d" alt="Solenoid" width="300">
   <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/6ea4e126-b2dd-4345-bb9e-8e8618f377ec" alt="Power Supply" width="300">
   <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/81a0c825-cf14-45d3-9444-9ed80a58196b" alt="Arduino Uno" width="300">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/d7149e7e-2d23-4650-ac42-9e366b81264d" alt="Solenoid" width="300">
 </p>
 
 

@@ -108,10 +108,6 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
    - **Problem Identification:** 5V from Arduino was insufficient for solenoid force.
    - **Solution Implementation:** Integrated 12V power supply with proper voltage regulation.
 
-  <p align="center">
-    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/4536b234-5575-4fc2-8bc1-8bb2b26fc575" alt="12V Power Supply" width="400">
-  </p>
-
 3. **Software Integration**
    - Updated Arduino code for pushbutton and solenoid coordination.
    - **Optimization and Testing:** Ensured compatibility with hardware changes.

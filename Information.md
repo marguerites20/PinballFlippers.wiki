@@ -41,7 +41,7 @@ In summary, flippers are essential components of pinball machines that enable pl
 ### Electrical Components
 
 - **Resistors:**
-  - 1 kOhm resistor
+  - 220 Ohm resistor
   - 10 kOhm resistor
 
 - **Pushbuttons:**
@@ -162,5 +162,38 @@ SOLENOID: Watch the solenoid in action [here](https://youtube.com/shorts/xeH0o7q
 TESTING: Watch testing of the flipper [here](https://www.youtube.com/shorts/vBTeoLElw1M).
 
 IMPLEMENTATION: Watch the final product [here]
+
+### Cost of the Project
+
+| Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
+|---------------------------|----------|------------------|------------------|
+| Arduino Uno R3            | 2        | $25              | $50              |
+| Solenoid                  | 2        | $9               | $18              |
+| 12V 2A Power Supply       | 2        | $6               | $12              |
+| USB Cable                 | 1        | $0               | $0               |
+| 220 ohm Resistor          | 2        | $0.10            | $0.20            |
+| 10 kOhm Resistor          | 2        | $0.10            | $0.20            |
+| Pushbutton                | 2        | $2               | $4               |
+| Diode (IN4001)            | 2        | $0.20            | $0.40            |
+| Transistor (TIP102)       | 2        | $1               | $2               |
+| 12 Wires                  | 2        | $5               | $10              |
+| Cardboard                 |          | $0               | $0               |
+| 3D Printing               |          | $0               | $0               |
+| **Total Cost**            |          |                  | **$96.80**       |
+
+### Hours and Time Spent
+
+| Task                              | Hours Spent |
+|-----------------------------------|-------------|
+| Design Planning                   | 3           |
+| Research                          | 6           |
+| Component Procurement             | 1           |
+| Circuit Assembly                  | 1           |
+| Mechanical Assembly               | 2           |
+| Coding and Programming            | 0.5         |
+| Testing and Troubleshooting       | 2           |
+| Documentation and Reporting       | 4           |
+| **Total Hours Spent**             | **19.5**    |
+
 
 

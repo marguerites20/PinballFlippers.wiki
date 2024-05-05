@@ -182,6 +182,7 @@ IMPLEMENTATION: Watch the final product [here]
 ---
 
 ### Cost of the Project
+This section provides a breakdown of the project's expenses, detailing the cost of various components and materials used in the construction of the pinball machine.
 
 | Component                 | Quantity | Unit Cost (USD) | Total Cost (USD) |
 |---------------------------|----------|------------------|------------------|
@@ -200,6 +201,7 @@ IMPLEMENTATION: Watch the final product [here]
 | **Total Cost**            |          |                  | **$96.80**       |
 
 ### Hours and Time Spent
+Here, you'll find a summary of the time invested in different project-related tasks, including design planning, research, assembly, coding, testing, and documentation.
 
 | Task                              | Hours Spent |
 |-----------------------------------|-------------|

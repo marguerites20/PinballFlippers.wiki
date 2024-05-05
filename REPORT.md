@@ -88,9 +88,17 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
 ### Execution
 
 1. **Hardware Construction**
-   - Integrated a pushbutton into the flipper mechanism without online guidance.
+   - Integrated a pushbutton into the flipper mechanism withonline guidance.
+                     + Here are some links that gave inspiration for the final design:
+                     + https://www.youtube.com/watch?v=nwVRMU9grSI
+                     + https://www.youtube.com/watch?v=Yh3TLXihUps
+                     + https://www.youtube.com/watch?v=P0dR5N7xC5c
    - **Innovative Approach:** Brainstormed ideas and custom-designed a mounting mechanism.
-   - **Custom Fabrication:** Utilized 3D modeling for compatibility with the flipper assembly.
+   - **Custom Fabrication:** Utilized 3D modeling for integration and protection.
+
+  <p align="center">
+    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/2b34c144-57f2-4196-a0fd-8187c2f8719f" alt="Electrical Components" width="300">
+  </p>
 
 2. **Electrical Wiring**
    - Upgraded to a 12V power supply AC adapter for sufficient solenoid power.
@@ -99,10 +107,6 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
 
   <p align="center">
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/4536b234-5575-4fc2-8bc1-8bb2b26fc575" alt="12V Power Supply" width="400">
-  </p>
-
-  <p align="center">
-    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/2b34c144-57f2-4196-a0fd-8187c2f8719f" alt="Electrical Components" width="300">
   </p>
 
 3. **Software Integration**

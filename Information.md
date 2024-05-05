@@ -34,7 +34,7 @@ In summary, flippers are essential components of pinball machines that enable pl
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/b2d79c66-e5f0-4ce1-86d3-0b2581148b6e" alt="Flipper Mechanism" width="300">
   </p>
 
-<p align="center">
+  <p align="center">
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/94f66b83-b782-4a52-b5e7-92d38ef57733" alt="Flipper Mechanism" width="300">
   </p>
 

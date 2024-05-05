@@ -29,7 +29,21 @@ In summary, flippers are essential components of pinball machines that enable pl
   </p>
 
 - **Flipper Mechanism:** Includes flipper arm and attachment for solenoid.
+
+  <p align="center">
+    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/b2d79c66-e5f0-4ce1-86d3-0b2581148b6e" alt="Flipper Mechanism" width="300">
+  </p>
+
+
+
+
 - **Electrical Components:** Resistors, pushbuttons, diodes, and transistors for control.
+
+<p align="center">
+    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/2b34c144-57f2-4196-a0fd-8187c2f8719f" alt="Electrical Components" width="300">
+  </p>
+
+
 
 ### Solenoids: Operation and Functionality
 

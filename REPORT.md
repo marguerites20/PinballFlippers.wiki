@@ -1,6 +1,9 @@
 ## Flipper Report
 
+---
+
 ### How Flippers Work
+---
 
 Flippers are fundamental components of a pinball machine, playing a crucial role in gameplay control and strategy. They are mechanical devices designed to launch or propel the pinball across the playfield by striking it with a rapidly moving paddle or arm. Here's how they work:
 

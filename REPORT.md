@@ -90,9 +90,13 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
 1. **Hardware Construction**
    - Integrated a pushbutton into the flipper mechanism withonline guidance.
                      + Here are some links that gave inspiration for the final design:
+
                      + https://www.youtube.com/watch?v=nwVRMU9grSI
+
                      + https://www.youtube.com/watch?v=Yh3TLXihUps
+
                      + https://www.youtube.com/watch?v=P0dR5N7xC5c
+
    - **Innovative Approach:** Brainstormed ideas and custom-designed a mounting mechanism.
    - **Custom Fabrication:** Utilized 3D modeling for integration and protection.
 

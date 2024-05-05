@@ -109,6 +109,12 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
    - Updated Arduino code for pushbutton and solenoid coordination.
    - **Optimization and Testing:** Ensured compatibility with hardware changes.
 
+
+  <p align="center">
+    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/0d9b36bb-a96c-4bc1-a150-445eaa06b8d0" width="300">
+  </p>
+
+
 4. **Testing and Validation**
    - Comprehensive testing for functionality and reliability.
    - **Success and Satisfaction:** 12V power supply enhanced performance, resolving initial limitations.

@@ -38,13 +38,39 @@ In summary, flippers are essential components of pinball machines that enable pl
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/94f66b83-b782-4a52-b5e7-92d38ef57733" alt="Flipper Mechanism" width="300">
   </p>
 
+### Electrical Components
 
-- **Electrical Components:** Resistors, pushbuttons, diodes, and transistors for control.
+- **Resistors:**
+  - 1 kOhm resistor
+  - 10 kOhm resistor
 
-  <p align="center">
-    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/2b34c144-57f2-4196-a0fd-8187c2f8719f" alt="Electrical Components" width="300">
-  </p>
+- **Pushbuttons:**
+  - 1 pushbutton
 
+- **Diodes:**
+  - IN4001 diode
+
+- **Transistors:**
+  - TIP102 transistor (NPN)
+
+- **Other Components:**
+  - 5V solenoid
+  - 12V 2A power supply AC adapter
+  - Arduino Uno R3
+  - USB cable
+  - 12 wires
+
+### Images of Electrical Components
+
+<p align="center">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/f8fd72b9-875a-4177-a07e-08b254a34c0f" alt="Resistors" width="300">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/078a7d80-72ce-435c-b55d-ebada2a67ad1" alt="Pushbutton" width="300">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/307fced0-d55b-411d-bcd4-494adc5ffb1d" alt="Diode" width="300">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/307e8d8c-6aa0-4e2a-99d1-480dd30d0621" alt="Transistor" width="300">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/d7149e7e-2d23-4650-ac42-9e366b81264d" alt="Solenoid" width="300">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/6ea4e126-b2dd-4345-bb9e-8e8618f377ec" alt="Power Supply" width="300">
+  <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/81a0c825-cf14-45d3-9444-9ed80a58196b" alt="Arduino Uno" width="300">
+</p>
 
 
 ### Solenoids: Operation and Functionality
@@ -73,6 +99,10 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
 
   <p align="center">
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/4536b234-5575-4fc2-8bc1-8bb2b26fc575" alt="12V Power Supply" width="400">
+  </p>
+
+  <p align="center">
+    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/2b34c144-57f2-4196-a0fd-8187c2f8719f" alt="Electrical Components" width="300">
   </p>
 
 3. **Software Integration**

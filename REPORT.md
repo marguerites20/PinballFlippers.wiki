@@ -99,14 +99,15 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
    - **Innovative Approach:** Brainstormed ideas and custom-designed a mounting mechanism.
    - **Custom Fabrication:** Utilized 3D modeling for integration and protection.
 
-  <p align="center">
-    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/2b34c144-57f2-4196-a0fd-8187c2f8719f" alt="Electrical Components" width="300">
-  </p>
-
 2. **Electrical Wiring**
    - Upgraded to a 12V power supply AC adapter for sufficient solenoid power.
    - **Problem Identification:** 5V from Arduino was insufficient for solenoid force.
    - **Solution Implementation:** Integrated 12V power supply with proper voltage regulation.
+
+  <p align="center">
+    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/2b34c144-57f2-4196-a0fd-8187c2f8719f" alt="Electrical Components" width="300">
+  </p>
+
 
 3. **Software Integration**
    - Updated Arduino code for pushbutton and solenoid coordination.

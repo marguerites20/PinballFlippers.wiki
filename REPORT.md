@@ -16,6 +16,8 @@ Flippers are fundamental components of a pinball machine, playing a crucial role
 
 In summary, flippers are essential components of pinball machines that enable players to interact with the game's mechanics and influence the trajectory of the pinball. Through a combination of mechanical design, electrical control, and player skill, flippers contribute to the dynamic and engaging gameplay experience that defines pinball.
 
+---
+
 ### Design Components
 
 - **Arduino Uno R3 Microcontroller:** Controls solenoid activation.

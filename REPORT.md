@@ -1,6 +1,5 @@
 ## Flipper Report
 
----
 
 ### How Flippers Work
 

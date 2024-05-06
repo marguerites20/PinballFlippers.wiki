@@ -139,6 +139,23 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
     <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/7532541b-634c-48eb-9fb6-0b6fb0192745" alt="Flipper Setup" width="400">
   </p>
 
+- **Flipper Implementation**
+
+
+<div style="text-align: center;">
+    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/f769c887-e702-4863-82c6-351fa51fa742" width="300">
+</div>
+
+<div style="text-align: center;">
+    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/593c3717-71d0-4cf3-91f6-e0c58c6c9879" width="300">
+</div>
+
+<div style="text-align: center;">
+    <img src="https://github.com/marguerites20/PinballFlippers/assets/93600413/0f53f681-06d0-4d9f-84ed-7ff21b7a1168" width="300">
+</div>
+
+
+
 ---
 
 ### 3D Modeling with Autodesk Fusion 360

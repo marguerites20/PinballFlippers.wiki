@@ -194,7 +194,7 @@ SOLENOID: Watch the solenoid in action [here](https://youtube.com/shorts/xeH0o7q
 
 TESTING: Watch testing of the flipper [here](https://www.youtube.com/shorts/vBTeoLElw1M).
 
-IMPLEMENTATION: Watch the final product [here](https://youtube.com/shorts/q-0z74U-QQc?feature=share)
+IMPLEMENTATION: Watch the final product [here](https://youtube.com/shorts/q-0z74U-QQc?feature=share).
 
 ---
 

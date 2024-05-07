@@ -140,7 +140,7 @@ When the solenoid is energized and then de-energized, the collapsing magnetic fi
   </p>
 
 - **Flipper Implementation**
-- These images show the implementation of the flipper mechanisms into the final pinball machine.
+  - These images show the implementation of the flipper mechanisms into the final pinball machine.
 
 <div align="center">
     <div style="display: inline-block; margin-right: 20px;">

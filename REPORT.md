@@ -228,9 +228,9 @@ Here, you'll find a summary of the time invested in different project-related ta
 | Circuit Assembly                  | 1           |
 | Mechanical Assembly               | 2           |
 | Coding and Programming            | 0.5         |
-| Testing and Troubleshooting       | 2           |
+| Testing and Troubleshooting       | 10           |
 | Documentation and Reporting       | 4           |
-| **Total Hours Spent**             | **19.5**    |
+| **Total Hours Spent**             | **27.5**    |
 
 
 
